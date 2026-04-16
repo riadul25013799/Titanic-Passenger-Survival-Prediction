@@ -1,7 +1,7 @@
 import streamlit as st
 import numpy as np
 import pandas as pd
-import RandomForestClassifier
+from sklearn.ensemble import RandomForestClassifier
 
 st.title("Titanic Survival Predictor")
 
